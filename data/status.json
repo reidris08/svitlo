@@ -1,13 +1,13 @@
 {
- "checkedAt": "2026-12-23T06:38:58.580Z",
+ "checkedAt": "2026-12-23T14:22:29.072Z",
  "emergency": {
   "active": false,
   "type": null,
   "queues": [],
   "since": null,
-  "text": null,
-  "postedAt": null,
-  "link": "https://t.me/poltavaOE",
-  "lastKind": null
+  "text": "ГАВ скасовано!\n\nО 10:10 скасовано ГАВ в повному обсязі.",
+  "postedAt": "2026-12-23T08:10:00.000Z",
+  "link": "https://t.me/poltavaOE/4737",
+  "lastKind": "cancel"
  }
 }
