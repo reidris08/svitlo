@@ -1,24 +1,13 @@
 {
- "checkedAt": "2026-12-30T18:32:20.139Z",
+ "checkedAt": "2026-12-30T23:59:38.849Z",
  "emergency": {
-  "active": true,
-  "type": "ГАВ",
-  "queues": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10
-  ],
-  "since": "2026-12-30T06:40:54.000Z",
-  "text": "В області застосовано ГАВ!\nОтримана команда НЕК “Укренерго” ввести ГАВ 10 черг.",
-  "postedAt": "2026-12-30T06:40:54.000Z",
-  "link": "https://t.me/poltavaOE/4772",
-  "lastKind": "intro"
+  "active": false,
+  "type": null,
+  "queues": [],
+  "since": null,
+  "text": null,
+  "postedAt": null,
+  "link": "https://t.me/poltavaOE",
+  "lastKind": null
  }
 }
