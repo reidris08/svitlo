@@ -290,9 +290,9 @@
   </form>
 </dialog>
 
-<script src="poe.js?v=12"></script>
-<script src="gav.js?v=12"></script>
-<script src="search.js?v=12"></script>
+<script src="poe.js?v=13"></script>
+<script src="gav.js?v=13"></script>
+<script src="search.js?v=13"></script>
 <script>
 "use strict";
 const QUEUES = ["1.1","1.2","2.1","2.2","3.1","3.2","4.1","4.2","5.1","5.2","6.1","6.2"];
@@ -647,6 +647,17 @@ $("places").onclick = (e) => {
 };
 
 /* ---------- старт ---------- */
+// Посилання з віджета несе чергу (?q=3.2): Safari може очистити збережені дані сайту,
+// тож беремо чергу з посилання й не питаємо її знову
+(function fromLink() {
+  const q = new URLSearchParams(location.search).get("q");
+  if (!q || !QUEUES.includes(q)) return;
+  let p = places.find((x) => x.id === activeId && x.queue === q) || places.find((x) => x.queue === q);
+  if (!p) { p = { id: Date.now().toString(36), address: "", queue: q }; places.push(p); save(LS.places, places); }
+  activeId = p.id; save(LS.active, activeId);
+  history.replaceState(null, "", location.pathname);
+})();
+
 render(); refresh();
 if (!places.length) setTimeout(() => openDialog(null), 450);
 setInterval(render, 30 * 1000);

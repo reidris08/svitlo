@@ -283,8 +283,9 @@ async function build() {
   const w = new ListWidget();
   const lock = family.startsWith("accessory");
   if (!lock) { w.backgroundColor = C.bg; w.setPadding(14, 14, 14, 14); }
-  w.url = BASE_URL;
+  w.url = BASE_URL;  // уточнюється нижче, коли відома черга
 
+  if (queue) w.url = BASE_URL + "?q=" + encodeURIComponent(queue);   // сайт відкриється одразу з цією чергою
   if (!queue) {
     const t = w.addText("Відкрийте Scriptable і оберіть чергу"); t.font = Font.mediumSystemFont(13); t.textColor = C.ink;
     return w;
